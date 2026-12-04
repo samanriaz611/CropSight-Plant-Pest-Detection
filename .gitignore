@@ -1,0 +1,41 @@
+# Python environment and generated files
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Local credentials and editor settings
+.env
+.streamlit/secrets.toml
+.vscode/
+
+# Local caches
+.cache/
+.torch/
+.ultralytics/
+Ultralytics/
+
+# Dataset copies are kept locally, not uploaded with the source
+/train/
+/valid/
+/test/
+/preprocessing/cleaned_dataset/
+
+# Downloaded and generated model weights
+/yolo11n.pt
+*.pt
+*.pth
+*.onnx
+
+# Keep only the trained checkpoint required by the app
+!runs/
+runs/*
+!runs/detect/
+runs/detect/*
+!runs/detect/crop_pest_balanced/
+runs/detect/crop_pest_balanced/*
+!runs/detect/crop_pest_balanced/weights/
+runs/detect/crop_pest_balanced/weights/*
+!runs/detect/crop_pest_balanced/weights/best.pt
+
